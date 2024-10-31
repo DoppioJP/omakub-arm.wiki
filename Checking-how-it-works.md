@@ -13,7 +13,13 @@
 macOS / Apple Silicon hosts
 
 - 8GB RAM
-- 8 cores
+- 4 cores
 
+#### Docker
+https://learn.arm.com/install-guides/docker/docker-engine/
+
+~~~
+dockerd-rootless-setuptool.sh install
+~~~
 
 ### UTM
